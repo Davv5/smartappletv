@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
+	<key>CFBundleExecutable</key>
+	<string>CouchRemote</string>
+	<key>CFBundleIdentifier</key>
+	<string>com.david.couchremote</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>CouchRemote</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.0</string>
+	<key>LSUIElement</key>
+	<true/>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>CouchRemote uses the microphone to turn speech on the Siri Remote into commands. Mac mic is only used if you turn on the fallback.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>CouchRemote transcribes what you say into the remote so it can run commands or type text.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>CouchRemote talks to a paired Apple Siri Remote over Bluetooth.</string>
+</dict>
+</plist>
